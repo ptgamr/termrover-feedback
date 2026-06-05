@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💬 Questions & general feedback
+    url: https://github.com/ptgamr/termrover-feedback/discussions
+    about: Ask questions, share your setup, or give open-ended feedback in Discussions.
+  - name: 🔒 Security, account, or billing
+    url: https://github.com/ptgamr/termrover-feedback/blob/main/SECURITY.md
+    about: Please report these privately by email — don't open a public issue.

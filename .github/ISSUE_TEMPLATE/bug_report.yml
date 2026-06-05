@@ -1,0 +1,70 @@
+name: 🐞 Bug report
+description: Something's broken or behaving unexpectedly
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping make TermRover better! Please search
+        [existing issues](../issues?q=is%3Aissue) first to avoid duplicates.
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - Android
+        - iOS
+    validations:
+      required: true
+  - type: input
+    id: app-version
+    attributes:
+      label: TermRover version
+      description: "Settings → About (e.g. 0.1.0)"
+    validations:
+      required: true
+  - type: input
+    id: os-version
+    attributes:
+      label: OS version
+      description: "e.g. Android 14, iOS 17.5"
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device
+      description: "e.g. Pixel 9a, iPhone 15"
+  - type: input
+    id: tmux-version
+    attributes:
+      label: tmux version (if relevant)
+      description: "Run `tmux -V` on the server you connect to"
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. …
+        2. …
+        3. …
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected vs. what happened
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Logs, screenshots, or anything else
+      description: Drag-and-drop images here. Avoid pasting secrets (keys, hostnames you'd rather keep private).
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched existing issues and this isn't a duplicate
+          required: true
